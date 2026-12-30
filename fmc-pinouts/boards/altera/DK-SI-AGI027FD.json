@@ -1,0 +1,1269 @@
+{
+  "mpn": "DK-SI-AGI027FD",
+  "side": "host",
+  "device": "AGIB027R31B1E1VC",
+  "source": "schematic",
+  "source_ref": "Altera Agilex 7 I-Series Transceiver-SoC Development Kit (4x F-Tile) board schematic 150-0330690-D1 rev D1: FMC+ Connector A/B sheets (41-44), FPGA GPIO bank 2F/3B/3A sheets (11, 15, 16), F-Tile 12C/12A sheets (18, 19), Clock Mux I-IV sheets (61-64). FMCA = FMC-A (J7), FMCB = FMC-B (J9). Full positional join of every connector pin against the VITA 57.1/57.4 grid and the FPGA symbol pin functions. Default-population paths only. FMC-A LA06/LA10/LA14/LA16/LA20 and CLK1_M2C reach the FPGA through factory-fitted 0-ohm bypasses (MAX3378E level-translator path not populated, a 1.8 V VADJ rework option). CLK0_M2C, CLK2_BIDIR, REFCLK_M2C (and FMC-B CLK1_M2C) are AC-coupled (0.22 uF). GBTCLK0-3_M2C do not reach the FPGA directly: each drives the CLK1 input of an Si53307 2:1 clock mux whose Q0 output is AC-coupled to the F-Tile reference clock ball recorded here (FMC-A: bank 12C refclk 1/2/4/5; FMC-B: bank 12A refclk 2/3/4/5); the muxes select the on-board clock by default and must be switched to the FMC input (DIP switches S10.2 and S22 for FMC-A, S23 for FMC-B, or the system MAX 10 register override, user guide 721605). SCL/SDA reach bank 3A through populated 0-ohm links and an always-populated MAX3378E 3.3 V-to-1.2 V translator. Not routed to the FPGA: HA/HB, CLK3_BIDIR, DP16-23 (unconnected); GBTCLK4/5 (0-ohm links not populated); PRSNT_M2C_L, PG_C2M, JTAG (system MAX 10); PG_M2C, CLK_DIR, GA0/GA1, TRST_L (pull resistors only). VREF excluded by repo convention (link not populated).",
+  "slots": [
+    {
+      "slot": "FMCA",
+      "type": "fmcp",
+      "signals": [
+        {
+          "signal": "CLK0_M2C_P",
+          "pin": "E54"
+        },
+        {
+          "signal": "CLK0_M2C_N",
+          "pin": "D55"
+        },
+        {
+          "signal": "CLK1_M2C_P",
+          "pin": "U42"
+        },
+        {
+          "signal": "CLK1_M2C_N",
+          "pin": "T43"
+        },
+        {
+          "signal": "CLK2_BIDIR_P",
+          "pin": "G52"
+        },
+        {
+          "signal": "CLK2_BIDIR_N",
+          "pin": "F53"
+        },
+        {
+          "signal": "DP0_C2M_P",
+          "pin": "BJ60"
+        },
+        {
+          "signal": "DP0_C2M_N",
+          "pin": "BH59"
+        },
+        {
+          "signal": "DP0_M2C_P",
+          "pin": "BJ66"
+        },
+        {
+          "signal": "DP0_M2C_N",
+          "pin": "BH65"
+        },
+        {
+          "signal": "DP1_C2M_P",
+          "pin": "BF63"
+        },
+        {
+          "signal": "DP1_C2M_N",
+          "pin": "BG62"
+        },
+        {
+          "signal": "DP1_M2C_P",
+          "pin": "BF69"
+        },
+        {
+          "signal": "DP1_M2C_N",
+          "pin": "BG68"
+        },
+        {
+          "signal": "DP2_C2M_P",
+          "pin": "BE60"
+        },
+        {
+          "signal": "DP2_C2M_N",
+          "pin": "BD59"
+        },
+        {
+          "signal": "DP2_M2C_P",
+          "pin": "BE66"
+        },
+        {
+          "signal": "DP2_M2C_N",
+          "pin": "BD65"
+        },
+        {
+          "signal": "DP3_C2M_P",
+          "pin": "BB63"
+        },
+        {
+          "signal": "DP3_C2M_N",
+          "pin": "BC62"
+        },
+        {
+          "signal": "DP3_M2C_P",
+          "pin": "BB69"
+        },
+        {
+          "signal": "DP3_M2C_N",
+          "pin": "BC68"
+        },
+        {
+          "signal": "DP4_C2M_P",
+          "pin": "BA60"
+        },
+        {
+          "signal": "DP4_C2M_N",
+          "pin": "AY59"
+        },
+        {
+          "signal": "DP4_M2C_P",
+          "pin": "BA66"
+        },
+        {
+          "signal": "DP4_M2C_N",
+          "pin": "AY65"
+        },
+        {
+          "signal": "DP5_C2M_P",
+          "pin": "AV63"
+        },
+        {
+          "signal": "DP5_C2M_N",
+          "pin": "AW62"
+        },
+        {
+          "signal": "DP5_M2C_P",
+          "pin": "AV69"
+        },
+        {
+          "signal": "DP5_M2C_N",
+          "pin": "AW68"
+        },
+        {
+          "signal": "DP6_C2M_P",
+          "pin": "AU60"
+        },
+        {
+          "signal": "DP6_C2M_N",
+          "pin": "AT59"
+        },
+        {
+          "signal": "DP6_M2C_P",
+          "pin": "AU66"
+        },
+        {
+          "signal": "DP6_M2C_N",
+          "pin": "AT65"
+        },
+        {
+          "signal": "DP7_C2M_P",
+          "pin": "AP63"
+        },
+        {
+          "signal": "DP7_C2M_N",
+          "pin": "AR62"
+        },
+        {
+          "signal": "DP7_M2C_P",
+          "pin": "AP69"
+        },
+        {
+          "signal": "DP7_M2C_N",
+          "pin": "AR68"
+        },
+        {
+          "signal": "DP8_C2M_P",
+          "pin": "AN60"
+        },
+        {
+          "signal": "DP8_C2M_N",
+          "pin": "AM59"
+        },
+        {
+          "signal": "DP8_M2C_P",
+          "pin": "AN66"
+        },
+        {
+          "signal": "DP8_M2C_N",
+          "pin": "AM65"
+        },
+        {
+          "signal": "DP9_C2M_P",
+          "pin": "AK63"
+        },
+        {
+          "signal": "DP9_C2M_N",
+          "pin": "AL62"
+        },
+        {
+          "signal": "DP9_M2C_P",
+          "pin": "AK69"
+        },
+        {
+          "signal": "DP9_M2C_N",
+          "pin": "AL68"
+        },
+        {
+          "signal": "DP10_C2M_P",
+          "pin": "AJ60"
+        },
+        {
+          "signal": "DP10_C2M_N",
+          "pin": "AH59"
+        },
+        {
+          "signal": "DP10_M2C_P",
+          "pin": "AJ66"
+        },
+        {
+          "signal": "DP10_M2C_N",
+          "pin": "AH65"
+        },
+        {
+          "signal": "DP11_C2M_P",
+          "pin": "AF63"
+        },
+        {
+          "signal": "DP11_C2M_N",
+          "pin": "AG62"
+        },
+        {
+          "signal": "DP11_M2C_P",
+          "pin": "AF69"
+        },
+        {
+          "signal": "DP11_M2C_N",
+          "pin": "AG68"
+        },
+        {
+          "signal": "DP12_C2M_P",
+          "pin": "AE60"
+        },
+        {
+          "signal": "DP12_C2M_N",
+          "pin": "AD59"
+        },
+        {
+          "signal": "DP12_M2C_P",
+          "pin": "AE66"
+        },
+        {
+          "signal": "DP12_M2C_N",
+          "pin": "AD65"
+        },
+        {
+          "signal": "DP13_C2M_P",
+          "pin": "AB63"
+        },
+        {
+          "signal": "DP13_C2M_N",
+          "pin": "AC62"
+        },
+        {
+          "signal": "DP13_M2C_P",
+          "pin": "AB69"
+        },
+        {
+          "signal": "DP13_M2C_N",
+          "pin": "AC68"
+        },
+        {
+          "signal": "DP14_C2M_P",
+          "pin": "AA60"
+        },
+        {
+          "signal": "DP14_C2M_N",
+          "pin": "Y59"
+        },
+        {
+          "signal": "DP14_M2C_P",
+          "pin": "AA66"
+        },
+        {
+          "signal": "DP14_M2C_N",
+          "pin": "Y65"
+        },
+        {
+          "signal": "DP15_C2M_P",
+          "pin": "V63"
+        },
+        {
+          "signal": "DP15_C2M_N",
+          "pin": "W62"
+        },
+        {
+          "signal": "DP15_M2C_P",
+          "pin": "V69"
+        },
+        {
+          "signal": "DP15_M2C_N",
+          "pin": "W68"
+        },
+        {
+          "signal": "GBTCLK0_M2C_P",
+          "pin": "AY57"
+        },
+        {
+          "signal": "GBTCLK0_M2C_N",
+          "pin": "BA56"
+        },
+        {
+          "signal": "GBTCLK1_M2C_P",
+          "pin": "BB57"
+        },
+        {
+          "signal": "GBTCLK1_M2C_N",
+          "pin": "BD57"
+        },
+        {
+          "signal": "GBTCLK2_M2C_P",
+          "pin": "AM57"
+        },
+        {
+          "signal": "GBTCLK2_M2C_N",
+          "pin": "AP57"
+        },
+        {
+          "signal": "GBTCLK3_M2C_P",
+          "pin": "Y57"
+        },
+        {
+          "signal": "GBTCLK3_M2C_N",
+          "pin": "AA56"
+        },
+        {
+          "signal": "LA00_CC_P",
+          "pin": "R46"
+        },
+        {
+          "signal": "LA00_CC_N",
+          "pin": "P47"
+        },
+        {
+          "signal": "LA01_CC_P",
+          "pin": "U44"
+        },
+        {
+          "signal": "LA01_CC_N",
+          "pin": "T45"
+        },
+        {
+          "signal": "LA02_P",
+          "pin": "AA46"
+        },
+        {
+          "signal": "LA02_N",
+          "pin": "AB47"
+        },
+        {
+          "signal": "LA03_P",
+          "pin": "R48"
+        },
+        {
+          "signal": "LA03_N",
+          "pin": "P49"
+        },
+        {
+          "signal": "LA04_P",
+          "pin": "AB45"
+        },
+        {
+          "signal": "LA04_N",
+          "pin": "AA44"
+        },
+        {
+          "signal": "LA05_P",
+          "pin": "L50"
+        },
+        {
+          "signal": "LA05_N",
+          "pin": "M51"
+        },
+        {
+          "signal": "LA06_P",
+          "pin": "AA42"
+        },
+        {
+          "signal": "LA06_N",
+          "pin": "AB43"
+        },
+        {
+          "signal": "LA07_P",
+          "pin": "W46"
+        },
+        {
+          "signal": "LA07_N",
+          "pin": "Y47"
+        },
+        {
+          "signal": "LA08_P",
+          "pin": "AE46"
+        },
+        {
+          "signal": "LA08_N",
+          "pin": "AD47"
+        },
+        {
+          "signal": "LA09_P",
+          "pin": "J54"
+        },
+        {
+          "signal": "LA09_N",
+          "pin": "K55"
+        },
+        {
+          "signal": "LA10_P",
+          "pin": "J52"
+        },
+        {
+          "signal": "LA10_N",
+          "pin": "K53"
+        },
+        {
+          "signal": "LA11_P",
+          "pin": "U46"
+        },
+        {
+          "signal": "LA11_N",
+          "pin": "T47"
+        },
+        {
+          "signal": "LA12_P",
+          "pin": "AE44"
+        },
+        {
+          "signal": "LA12_N",
+          "pin": "AD45"
+        },
+        {
+          "signal": "LA13_P",
+          "pin": "E60"
+        },
+        {
+          "signal": "LA13_N",
+          "pin": "D61"
+        },
+        {
+          "signal": "LA14_P",
+          "pin": "J56"
+        },
+        {
+          "signal": "LA14_N",
+          "pin": "K57"
+        },
+        {
+          "signal": "LA15_P",
+          "pin": "W44"
+        },
+        {
+          "signal": "LA15_N",
+          "pin": "Y45"
+        },
+        {
+          "signal": "LA16_P",
+          "pin": "W42"
+        },
+        {
+          "signal": "LA16_N",
+          "pin": "Y43"
+        },
+        {
+          "signal": "LA17_CC_P",
+          "pin": "J50"
+        },
+        {
+          "signal": "LA17_CC_N",
+          "pin": "K51"
+        },
+        {
+          "signal": "LA18_CC_P",
+          "pin": "G50"
+        },
+        {
+          "signal": "LA18_CC_N",
+          "pin": "F51"
+        },
+        {
+          "signal": "LA19_P",
+          "pin": "J48"
+        },
+        {
+          "signal": "LA19_N",
+          "pin": "K49"
+        },
+        {
+          "signal": "LA20_P",
+          "pin": "A60"
+        },
+        {
+          "signal": "LA20_N",
+          "pin": "B61"
+        },
+        {
+          "signal": "LA21_P",
+          "pin": "J46"
+        },
+        {
+          "signal": "LA21_N",
+          "pin": "K47"
+        },
+        {
+          "signal": "LA22_P",
+          "pin": "A58"
+        },
+        {
+          "signal": "LA22_N",
+          "pin": "B59"
+        },
+        {
+          "signal": "LA23_P",
+          "pin": "E58"
+        },
+        {
+          "signal": "LA23_N",
+          "pin": "D59"
+        },
+        {
+          "signal": "LA24_P",
+          "pin": "L48"
+        },
+        {
+          "signal": "LA24_N",
+          "pin": "M49"
+        },
+        {
+          "signal": "LA25_P",
+          "pin": "A56"
+        },
+        {
+          "signal": "LA25_N",
+          "pin": "B57"
+        },
+        {
+          "signal": "LA26_P",
+          "pin": "E56"
+        },
+        {
+          "signal": "LA26_N",
+          "pin": "D57"
+        },
+        {
+          "signal": "LA27_P",
+          "pin": "L46"
+        },
+        {
+          "signal": "LA27_N",
+          "pin": "M47"
+        },
+        {
+          "signal": "LA28_P",
+          "pin": "G48"
+        },
+        {
+          "signal": "LA28_N",
+          "pin": "F49"
+        },
+        {
+          "signal": "LA29_P",
+          "pin": "G56"
+        },
+        {
+          "signal": "LA29_N",
+          "pin": "F57"
+        },
+        {
+          "signal": "LA30_P",
+          "pin": "A50"
+        },
+        {
+          "signal": "LA30_N",
+          "pin": "B51"
+        },
+        {
+          "signal": "LA31_P",
+          "pin": "G54"
+        },
+        {
+          "signal": "LA31_N",
+          "pin": "F55"
+        },
+        {
+          "signal": "LA32_P",
+          "pin": "G46"
+        },
+        {
+          "signal": "LA32_N",
+          "pin": "F47"
+        },
+        {
+          "signal": "LA33_P",
+          "pin": "AE42"
+        },
+        {
+          "signal": "LA33_N",
+          "pin": "AD43"
+        },
+        {
+          "signal": "REFCLK_C2M_P",
+          "pin": "E52"
+        },
+        {
+          "signal": "REFCLK_C2M_N",
+          "pin": "D53"
+        },
+        {
+          "signal": "REFCLK_M2C_P",
+          "pin": "R50"
+        },
+        {
+          "signal": "REFCLK_M2C_N",
+          "pin": "P51"
+        },
+        {
+          "signal": "SYNC_C2M_P",
+          "pin": "A52"
+        },
+        {
+          "signal": "SYNC_C2M_N",
+          "pin": "B53"
+        },
+        {
+          "signal": "SYNC_M2C_P",
+          "pin": "A54"
+        },
+        {
+          "signal": "SYNC_M2C_N",
+          "pin": "B55"
+        },
+        {
+          "signal": "SCL",
+          "pin": "E64"
+        },
+        {
+          "signal": "SDA",
+          "pin": "D65"
+        }
+      ]
+    },
+    {
+      "slot": "FMCB",
+      "type": "fmcp",
+      "signals": [
+        {
+          "signal": "CLK0_M2C_P",
+          "pin": "DF43"
+        },
+        {
+          "signal": "CLK0_M2C_N",
+          "pin": "DG44"
+        },
+        {
+          "signal": "CLK1_M2C_P",
+          "pin": "DD47"
+        },
+        {
+          "signal": "CLK1_M2C_N",
+          "pin": "DE48"
+        },
+        {
+          "signal": "CLK2_BIDIR_P",
+          "pin": "DP45"
+        },
+        {
+          "signal": "CLK2_BIDIR_N",
+          "pin": "DR46"
+        },
+        {
+          "signal": "DP0_C2M_P",
+          "pin": "DA60"
+        },
+        {
+          "signal": "DP0_C2M_N",
+          "pin": "CY59"
+        },
+        {
+          "signal": "DP0_M2C_P",
+          "pin": "DA66"
+        },
+        {
+          "signal": "DP0_M2C_N",
+          "pin": "CY65"
+        },
+        {
+          "signal": "DP1_C2M_P",
+          "pin": "CV63"
+        },
+        {
+          "signal": "DP1_C2M_N",
+          "pin": "CW62"
+        },
+        {
+          "signal": "DP1_M2C_P",
+          "pin": "CV69"
+        },
+        {
+          "signal": "DP1_M2C_N",
+          "pin": "CW68"
+        },
+        {
+          "signal": "DP2_C2M_P",
+          "pin": "CU60"
+        },
+        {
+          "signal": "DP2_C2M_N",
+          "pin": "CT59"
+        },
+        {
+          "signal": "DP2_M2C_P",
+          "pin": "CU66"
+        },
+        {
+          "signal": "DP2_M2C_N",
+          "pin": "CT65"
+        },
+        {
+          "signal": "DP3_C2M_P",
+          "pin": "CP63"
+        },
+        {
+          "signal": "DP3_C2M_N",
+          "pin": "CR62"
+        },
+        {
+          "signal": "DP3_M2C_P",
+          "pin": "CP69"
+        },
+        {
+          "signal": "DP3_M2C_N",
+          "pin": "CR68"
+        },
+        {
+          "signal": "DP4_C2M_P",
+          "pin": "CN60"
+        },
+        {
+          "signal": "DP4_C2M_N",
+          "pin": "CM59"
+        },
+        {
+          "signal": "DP4_M2C_P",
+          "pin": "CN66"
+        },
+        {
+          "signal": "DP4_M2C_N",
+          "pin": "CM65"
+        },
+        {
+          "signal": "DP5_C2M_P",
+          "pin": "CK63"
+        },
+        {
+          "signal": "DP5_C2M_N",
+          "pin": "CL62"
+        },
+        {
+          "signal": "DP5_M2C_P",
+          "pin": "CK69"
+        },
+        {
+          "signal": "DP5_M2C_N",
+          "pin": "CL68"
+        },
+        {
+          "signal": "DP6_C2M_P",
+          "pin": "CJ60"
+        },
+        {
+          "signal": "DP6_C2M_N",
+          "pin": "CH59"
+        },
+        {
+          "signal": "DP6_M2C_P",
+          "pin": "CJ66"
+        },
+        {
+          "signal": "DP6_M2C_N",
+          "pin": "CH65"
+        },
+        {
+          "signal": "DP7_C2M_P",
+          "pin": "CF63"
+        },
+        {
+          "signal": "DP7_C2M_N",
+          "pin": "CG62"
+        },
+        {
+          "signal": "DP7_M2C_P",
+          "pin": "CF69"
+        },
+        {
+          "signal": "DP7_M2C_N",
+          "pin": "CG68"
+        },
+        {
+          "signal": "DP8_C2M_P",
+          "pin": "CE60"
+        },
+        {
+          "signal": "DP8_C2M_N",
+          "pin": "CD59"
+        },
+        {
+          "signal": "DP8_M2C_P",
+          "pin": "CE66"
+        },
+        {
+          "signal": "DP8_M2C_N",
+          "pin": "CD65"
+        },
+        {
+          "signal": "DP9_C2M_P",
+          "pin": "CB63"
+        },
+        {
+          "signal": "DP9_C2M_N",
+          "pin": "CC62"
+        },
+        {
+          "signal": "DP9_M2C_P",
+          "pin": "CB69"
+        },
+        {
+          "signal": "DP9_M2C_N",
+          "pin": "CC68"
+        },
+        {
+          "signal": "DP10_C2M_P",
+          "pin": "CA60"
+        },
+        {
+          "signal": "DP10_C2M_N",
+          "pin": "BY59"
+        },
+        {
+          "signal": "DP10_M2C_P",
+          "pin": "CA66"
+        },
+        {
+          "signal": "DP10_M2C_N",
+          "pin": "BY65"
+        },
+        {
+          "signal": "DP11_C2M_P",
+          "pin": "BV63"
+        },
+        {
+          "signal": "DP11_C2M_N",
+          "pin": "BW62"
+        },
+        {
+          "signal": "DP11_M2C_P",
+          "pin": "BV69"
+        },
+        {
+          "signal": "DP11_M2C_N",
+          "pin": "BW68"
+        },
+        {
+          "signal": "DP12_C2M_P",
+          "pin": "BU60"
+        },
+        {
+          "signal": "DP12_C2M_N",
+          "pin": "BT59"
+        },
+        {
+          "signal": "DP12_M2C_P",
+          "pin": "BU66"
+        },
+        {
+          "signal": "DP12_M2C_N",
+          "pin": "BT65"
+        },
+        {
+          "signal": "DP13_C2M_P",
+          "pin": "BP63"
+        },
+        {
+          "signal": "DP13_C2M_N",
+          "pin": "BR62"
+        },
+        {
+          "signal": "DP13_M2C_P",
+          "pin": "BP69"
+        },
+        {
+          "signal": "DP13_M2C_N",
+          "pin": "BR68"
+        },
+        {
+          "signal": "DP14_C2M_P",
+          "pin": "BN60"
+        },
+        {
+          "signal": "DP14_C2M_N",
+          "pin": "BM59"
+        },
+        {
+          "signal": "DP14_M2C_P",
+          "pin": "BN66"
+        },
+        {
+          "signal": "DP14_M2C_N",
+          "pin": "BM65"
+        },
+        {
+          "signal": "DP15_C2M_P",
+          "pin": "BK63"
+        },
+        {
+          "signal": "DP15_C2M_N",
+          "pin": "BL62"
+        },
+        {
+          "signal": "DP15_M2C_P",
+          "pin": "BK69"
+        },
+        {
+          "signal": "DP15_M2C_N",
+          "pin": "BL68"
+        },
+        {
+          "signal": "GBTCLK0_M2C_P",
+          "pin": "CN56"
+        },
+        {
+          "signal": "GBTCLK0_M2C_N",
+          "pin": "CP57"
+        },
+        {
+          "signal": "GBTCLK1_M2C_P",
+          "pin": "CE56"
+        },
+        {
+          "signal": "GBTCLK1_M2C_N",
+          "pin": "CG56"
+        },
+        {
+          "signal": "GBTCLK2_M2C_P",
+          "pin": "CH57"
+        },
+        {
+          "signal": "GBTCLK2_M2C_N",
+          "pin": "CJ56"
+        },
+        {
+          "signal": "GBTCLK3_M2C_P",
+          "pin": "BY57"
+        },
+        {
+          "signal": "GBTCLK3_M2C_N",
+          "pin": "CB57"
+        },
+        {
+          "signal": "LA00_CC_P",
+          "pin": "DD45"
+        },
+        {
+          "signal": "LA00_CC_N",
+          "pin": "DE46"
+        },
+        {
+          "signal": "LA01_CC_P",
+          "pin": "CT45"
+        },
+        {
+          "signal": "LA01_CC_N",
+          "pin": "CU46"
+        },
+        {
+          "signal": "LA02_P",
+          "pin": "DD37"
+        },
+        {
+          "signal": "LA02_N",
+          "pin": "DE38"
+        },
+        {
+          "signal": "LA03_P",
+          "pin": "DB47"
+        },
+        {
+          "signal": "LA03_N",
+          "pin": "DA48"
+        },
+        {
+          "signal": "LA04_P",
+          "pin": "DD39"
+        },
+        {
+          "signal": "LA04_N",
+          "pin": "DE40"
+        },
+        {
+          "signal": "LA05_P",
+          "pin": "DF41"
+        },
+        {
+          "signal": "LA05_N",
+          "pin": "DG42"
+        },
+        {
+          "signal": "LA06_P",
+          "pin": "DB37"
+        },
+        {
+          "signal": "LA06_N",
+          "pin": "DA38"
+        },
+        {
+          "signal": "LA07_P",
+          "pin": "DK37"
+        },
+        {
+          "signal": "LA07_N",
+          "pin": "DJ38"
+        },
+        {
+          "signal": "LA08_P",
+          "pin": "DK39"
+        },
+        {
+          "signal": "LA08_N",
+          "pin": "DJ40"
+        },
+        {
+          "signal": "LA09_P",
+          "pin": "DP43"
+        },
+        {
+          "signal": "LA09_N",
+          "pin": "DR44"
+        },
+        {
+          "signal": "LA10_P",
+          "pin": "DM43"
+        },
+        {
+          "signal": "LA10_N",
+          "pin": "DL44"
+        },
+        {
+          "signal": "LA11_P",
+          "pin": "DF39"
+        },
+        {
+          "signal": "LA11_N",
+          "pin": "DG40"
+        },
+        {
+          "signal": "LA12_P",
+          "pin": "DF37"
+        },
+        {
+          "signal": "LA12_N",
+          "pin": "DG38"
+        },
+        {
+          "signal": "LA13_P",
+          "pin": "DP41"
+        },
+        {
+          "signal": "LA13_N",
+          "pin": "DR42"
+        },
+        {
+          "signal": "LA14_P",
+          "pin": "DM45"
+        },
+        {
+          "signal": "LA14_N",
+          "pin": "DL46"
+        },
+        {
+          "signal": "LA15_P",
+          "pin": "DB39"
+        },
+        {
+          "signal": "LA15_N",
+          "pin": "DA40"
+        },
+        {
+          "signal": "LA16_P",
+          "pin": "CM43"
+        },
+        {
+          "signal": "LA16_N",
+          "pin": "CL44"
+        },
+        {
+          "signal": "LA17_CC_P",
+          "pin": "CP41"
+        },
+        {
+          "signal": "LA17_CC_N",
+          "pin": "CR42"
+        },
+        {
+          "signal": "LA18_CC_P",
+          "pin": "CL42"
+        },
+        {
+          "signal": "LA18_CC_N",
+          "pin": "CM41"
+        },
+        {
+          "signal": "LA19_P",
+          "pin": "CT43"
+        },
+        {
+          "signal": "LA19_N",
+          "pin": "CU44"
+        },
+        {
+          "signal": "LA20_P",
+          "pin": "DB41"
+        },
+        {
+          "signal": "LA20_N",
+          "pin": "DA42"
+        },
+        {
+          "signal": "LA21_P",
+          "pin": "DD41"
+        },
+        {
+          "signal": "LA21_N",
+          "pin": "DE42"
+        },
+        {
+          "signal": "LA22_P",
+          "pin": "DK41"
+        },
+        {
+          "signal": "LA22_N",
+          "pin": "DJ42"
+        },
+        {
+          "signal": "LA23_P",
+          "pin": "DM41"
+        },
+        {
+          "signal": "LA23_N",
+          "pin": "DL42"
+        },
+        {
+          "signal": "LA24_P",
+          "pin": "DB45"
+        },
+        {
+          "signal": "LA24_N",
+          "pin": "DA46"
+        },
+        {
+          "signal": "LA25_P",
+          "pin": "DF47"
+        },
+        {
+          "signal": "LA25_N",
+          "pin": "DG48"
+        },
+        {
+          "signal": "LA26_P",
+          "pin": "DD43"
+        },
+        {
+          "signal": "LA26_N",
+          "pin": "DE44"
+        },
+        {
+          "signal": "LA27_P",
+          "pin": "CP43"
+        },
+        {
+          "signal": "LA27_N",
+          "pin": "CR44"
+        },
+        {
+          "signal": "LA28_P",
+          "pin": "CY43"
+        },
+        {
+          "signal": "LA28_N",
+          "pin": "CW44"
+        },
+        {
+          "signal": "LA29_P",
+          "pin": "CW46"
+        },
+        {
+          "signal": "LA29_N",
+          "pin": "CY45"
+        },
+        {
+          "signal": "LA30_P",
+          "pin": "CL46"
+        },
+        {
+          "signal": "LA30_N",
+          "pin": "CM45"
+        },
+        {
+          "signal": "LA31_P",
+          "pin": "CR46"
+        },
+        {
+          "signal": "LA31_N",
+          "pin": "CP45"
+        },
+        {
+          "signal": "LA32_P",
+          "pin": "DB43"
+        },
+        {
+          "signal": "LA32_N",
+          "pin": "DA44"
+        },
+        {
+          "signal": "LA33_P",
+          "pin": "CW42"
+        },
+        {
+          "signal": "LA33_N",
+          "pin": "CY41"
+        },
+        {
+          "signal": "REFCLK_C2M_P",
+          "pin": "DF45"
+        },
+        {
+          "signal": "REFCLK_C2M_N",
+          "pin": "DG46"
+        },
+        {
+          "signal": "REFCLK_M2C_P",
+          "pin": "CU42"
+        },
+        {
+          "signal": "REFCLK_M2C_N",
+          "pin": "CT41"
+        },
+        {
+          "signal": "SYNC_C2M_P",
+          "pin": "DK45"
+        },
+        {
+          "signal": "SYNC_C2M_N",
+          "pin": "DJ46"
+        },
+        {
+          "signal": "SYNC_M2C_P",
+          "pin": "DJ44"
+        },
+        {
+          "signal": "SYNC_M2C_N",
+          "pin": "DK43"
+        },
+        {
+          "signal": "SCL",
+          "pin": "C66"
+        },
+        {
+          "signal": "SDA",
+          "pin": "B67"
+        }
+      ]
+    }
+  ]
+}
